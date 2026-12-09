@@ -9,12 +9,16 @@ No secrets live here: the bot token and all data stay in Google Apps Script.
 ## 2. Project Structure
 ```text
 emg-attendance-app/
++-- .agent/
+|   +-- rules/
 +-- index.html
++-- PROJECT_MD.md
 +-- README.md
 +-- test.html
 ```
 
 ## 3. Recent History & What's Done
+- `516ec67` *(2026-12-07)* — docs: add PROJECT_MD.md and AI auto-sync rule
 - `bb8da04` *(2026-11-03)* — Mini App: rotating staff — pick nearest allowed branch, honour branch from button
 - `8e6e076` *(2026-11-01)* — Mini App: request camera only from a tap (or when already granted), one permission prompt at a time, 10s hang detection
 - `1019ec9` *(2026-11-01)* — Mini App: auto check-in/out when opened from menu, device diagnostics report
