@@ -18,6 +18,7 @@ emg-attendance-app/
 ```
 
 ## 3. Recent History & What's Done
+- `b552a50` *(2026-12-10)* — Sync from JA-XING 2026-12-10 01:31
 - `516ec67` *(2026-12-07)* — docs: add PROJECT_MD.md and AI auto-sync rule
 - `bb8da04` *(2026-11-03)* — Mini App: rotating staff — pick nearest allowed branch, honour branch from button
 - `8e6e076` *(2026-11-01)* — Mini App: request camera only from a tap (or when already granted), one permission prompt at a time, 10s hang detection
