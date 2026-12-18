@@ -18,6 +18,7 @@ emg-attendance-app/
 ```
 
 ## 3. Recent History & What's Done
+- `07e9ebf` *(2026-12-10)* — Sync from JA-XING 2026-12-10 16:04
 - `b552a50` *(2026-12-10)* — Sync from JA-XING 2026-12-10 01:31
 - `516ec67` *(2026-12-07)* — docs: add PROJECT_MD.md and AI auto-sync rule
 - `bb8da04` *(2026-11-03)* — Mini App: rotating staff — pick nearest allowed branch, honour branch from button
